@@ -1,0 +1,100 @@
+{
+  "analysis_date": "2025-10-11 16:50:11",
+  "dataset_summary": {
+    "total_records": 7789,
+    "total_columns": 15,
+    "date_range": {
+      "earliest": "2008-01-01",
+      "latest": "2021-01-16"
+    }
+  },
+  "content_distribution": {
+    "movies": 5379,
+    "tv_shows": 2410,
+    "movies_percentage": 69.06,
+    "tv_shows_percentage": 30.94
+  },
+  "top_countries": {
+    "United States": 2884,
+    "India": 956,
+    "United Kingdom": 577,
+    "Unknown": 507,
+    "Canada": 259,
+    "Japan": 237,
+    "France": 196,
+    "South Korea": 194,
+    "Spain": 168,
+    "Mexico": 123
+  },
+  "rating_distribution": {
+    "TV-MA": 2865,
+    "TV-14": 1931,
+    "TV-PG": 806,
+    "R": 665,
+    "PG-13": 386,
+    "TV-Y": 280,
+    "TV-Y7": 271,
+    "PG": 247,
+    "TV-G": 194,
+    "NR": 84,
+    "G": 39,
+    "TV-Y7-FV": 6,
+    "UR": 5,
+    "NC-17": 3
+  },
+  "yearly_trends": {
+    "2008.0": 2,
+    "2009.0": 2,
+    "2010.0": 1,
+    "2011.0": 13,
+    "2012.0": 3,
+    "2013.0": 10,
+    "2014.0": 24,
+    "2015.0": 79,
+    "2016.0": 432,
+    "2017.0": 1201,
+    "2018.0": 1661,
+    "2019.0": 2137,
+    "2020.0": 2009,
+    "2021.0": 117
+  },
+  "monthly_trends": {
+    "1.0": 746,
+    "2.0": 466,
+    "3.0": 661,
+    "4.0": 597,
+    "5.0": 537,
+    "6.0": 538,
+    "7.0": 592,
+    "8.0": 612,
+    "9.0": 615,
+    "10.0": 780,
+    "11.0": 730,
+    "12.0": 817
+  },
+  "duration_analysis": {
+    "movies": {
+      "avg_duration": 99.31,
+      "min_duration": 3.0,
+      "max_duration": 312.0
+    },
+    "tv_shows": {
+      "avg_seasons": 1.78,
+      "min_seasons": 1.0,
+      "max_seasons": 16.0
+    }
+  },
+  "insights": [
+    "Movies dominate the catalog with over 60% of content, indicating Netflix's focus on cinematic content.",
+    "United States leads content production with 37.03% of total content.",
+    "TV-MA content dominates with 36.78% of the catalog, targeting mature audiences.",
+    "Content releases peaked in 2019.0 with 2137 titles."
+  ],
+  "recommendations": [
+    "Focus on underrepresented genres to capture niche audiences and increase content diversity.",
+    "Increase international content production to expand global market reach and cultural representation.",
+    "Invest in original content production to reduce dependency on licensed content and improve profit margins.",
+    "Optimize release schedules based on historical performance data to maximize audience engagement.",
+    "Develop content for different rating categories to cater to diverse age groups and viewing preferences."
+  ]
+}
